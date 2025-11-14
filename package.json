@@ -1,0 +1,29 @@
+{
+  "name": "web-search-mcp",
+  "version": "1.0.0",
+  "description": "Local web search MCP server for Claude Desktop with HTTP API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "api": "node api-server.js",
+    "dev": "node api-server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "mcp",
+    "web-search",
+    "claude-desktop"
+  ],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.22.0",
+    "axios": "^1.13.2",
+    "cheerio": "^1.1.2",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "helmet": "^8.1.0",
+    "morgan": "^1.10.1"
+  }
+}
